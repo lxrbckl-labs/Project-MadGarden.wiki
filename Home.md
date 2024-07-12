@@ -1,7 +1,5 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project MadGarden
+> Autonomously develop and display your tech stack network from the tools used in your repositories.
 
 ---
 ### Why it's discontinued?
