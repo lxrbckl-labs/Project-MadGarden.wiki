@@ -6,7 +6,7 @@
 version: '3.8'
 
 services:
-  heimir:
+  madgarden:
     image: lxrbckl/project-madgarden:latest
     environment:
 
