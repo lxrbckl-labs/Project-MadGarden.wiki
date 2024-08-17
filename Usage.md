@@ -19,14 +19,11 @@ services:
       - branch=
       - owner=
       - file=README.md
-      - excludedBranches=
       - repository=
+      - excludedBranches=
       - token=
       - source=
       - urlGitHubUsers=
-
-x-global:
-  pull: always
 ```
 
 ---
