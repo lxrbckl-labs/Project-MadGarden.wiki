@@ -1,2 +1,2 @@
 ## Resources
-# [`Docker Hub`](https://hub.docker.com/r/lxrbckl/project-madgarden)
+## [`Docker Hub`](https://hub.docker.com/r/lxrbckl/project-madgarden)
