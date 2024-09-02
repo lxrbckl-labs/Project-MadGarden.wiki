@@ -10,19 +10,20 @@ services:
     image: lxrbckl/project-madgarden:latest
     environment:
 
-      - splitDelimeter=\n
+      - tokenOctokit=
+
+      - fileDelimeter=\n
       - bigBreaker=\n\n---\n
       - smallBreaker=\n\n# \n
       - urlElementResources=
       - urlElementDescriptions=
-      
+
       - branch=
       - owner=
       - file=README.md
       - repository=
-      - excludedBranches=
-      - token=
-      - source=
+      - excludedBranches=empty
+      - tree=
       - urlGitHubUsers=
 ```
 
