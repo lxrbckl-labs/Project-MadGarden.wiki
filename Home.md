@@ -1,1 +1,1 @@
-## *`V1`* `-` [`Wiki`](https://github.com/lxRbckl/Project-MadGarden/wiki/V1)
+## *`V1 - `* [`Wiki`](https://github.com/lxRbckl/Project-MadGarden/wiki/V1)
